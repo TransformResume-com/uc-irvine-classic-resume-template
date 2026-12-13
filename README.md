@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/uc-irvine-classic-resume-template?ref=github)
 
-![UC Irvine Classic Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a261b8-a3d6-716e-9704-d239d0060974/1797061309860.webp)
+![UC Irvine Classic Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a261b8-a3d6-716e-9704-d239d0060974/1797154180509.webp)
 
 [Download the sample PDF](uc-irvine-classic-resume-template.pdf)
 
