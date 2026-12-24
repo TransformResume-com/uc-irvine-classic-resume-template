@@ -10,6 +10,14 @@
 
 A plain one-page resume for undergraduate students. Centered name, a single contact line, bold capital section titles and dates on the right. Fits education, internships, teaching, club leadership and skills on one Letter page.
 
+## Who this is for
+
+Students and graduates of UC Irvine Classic (UCI) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+UC Irvine Classic resume template, UC Irvine Classic resume, UC Irvine Classic CV, UCI resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
